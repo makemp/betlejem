@@ -1,0 +1,101 @@
+// Who sounds like what, and how each line is to be played.
+// `[…]` are directions for the actor (Eleven v4 audio tags): they are performed, not spoken, and never shown in the game.
+
+/** ElevenLabs voice ids. `mood` is used for any line without a direction of its own. */
+export const VOICES = {
+  narrator: { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George', mood: 'hushed, reverent storytelling, unhurried', stability: 0.6 },
+  angel: { id: 'ksryVoNAGZT8GxWCTiVm', name: 'Elariel X', mood: 'radiant, majestic, tender', stability: 0.5 },
+  you: { id: 'EtGAAwTx6aMveVbqUxuU', name: 'Joseph', mood: 'quiet, plain-spoken', stability: 0.45 },
+  elder: { id: 'htZQqY7WtacRNV7s62Iy', name: 'Daniel', mood: 'dry, fond, unhurried old man', stability: 0.45 },
+  boy: { id: 'XjGYkUkzth8BPs29fmcV', name: 'Teddy Twinkle', mood: 'soft, natural, shy young boy', stability: 0.5 },
+  watchman: { id: 'q1h5HGdnfVxp4TXTJRNN', name: 'Gideon', mood: 'gruff, tired, deadpan', stability: 0.45 },
+  woman: { id: 'RU8huomG1ebFQW6nNko3', name: 'Maria', mood: 'wry, tired, kind', stability: 0.45 },
+  grandmother: { id: 'kkPJzQOWz2Oz9cUaEaQd', name: 'Beatrice', mood: 'very old woman, dry and warm, slow', stability: 0.45 },
+  innkeeper: { id: 'ytcsltLTtCHxNn1vC76H', name: 'Ricky', mood: 'exhausted, exasperated, low', stability: 0.4 },
+  mary: { id: 'zfq0mjESBX0oZFsBn17V', name: 'Annabella', mood: 'very soft, tired, glowing', stability: 0.5 },
+  joseph: { id: '7rQX8r6PVq3gfJ8rZzyE', name: 'John North', mood: 'low, gentle, relieved', stability: 0.5 },
+};
+
+/** The line exactly as it is written in text.ts, and the same words with directions. */
+export const DIRECTION = {
+  // Old Tobiah
+  'Still standing there? I thought I was the only one whose knees had gone.': '[dry, amused] Still standing there? [soft chuckle] I thought I was the only one whose knees had gone.',
+  'Forty winters in these hills. I’ve seen wolves, floods and tax collectors. Never that.': '[low, shaken, slow] Forty winters in these hills. I’ve seen wolves, floods and… tax collectors. [awed, almost a whisper] Never that.',
+  'You again. That star won’t wait all night.': '[mock stern] You again. That star won’t wait all night.',
+  '…Well. Maybe this one will.': '[softly, looking up] …Well. Maybe this one will.',
+  'I saw the light from here. Go on, then. Tell me.': '[eager, holding it back] I saw the light from here. Go on, then. Tell me.',
+  '…Good. That’s the part I wanted.': '[moved, quiet] …Good. That’s the part I wanted.',
+  'And if you lose the track, look up. That one wasn’t there last night.': '[wry] And if you lose the track, look up. [hushed] That one wasn’t there last night.',
+  'Somebody has to sit with the flock. You’ve the legs for it. I’ve the excuse.': '[dry, self-mocking] Somebody has to sit with the flock. You’ve the legs for it. I’ve the excuse.',
+  'But come back and tell me. All of it. Don’t leave out the small parts.': '[suddenly earnest] But come back and tell me. All of it. Don’t leave out the small parts.',
+  'All but one. Tali. More nerve than sense, that lamb.': '[sighs] All but one. Tali. [fond] More nerve than sense, that lamb.',
+  'Walk well. And wipe your feet before you go in.': '[warm] Walk well. [gruff, joking] And wipe your feet before you go in.',
+  // Asher
+  'My hands won’t stop shaking. I’ve played the same tune nine times.': '[breathless, quiet young boy] My hands won’t stop shaking. I’ve played the same tune nine times.',
+  'Ten times now.': '[small, sheepish] Ten times now.',
+  'You found him! Did you tell him about the tune?': '[excited] You found him! Did you tell him about the tune?',
+  'No.': '[quick, defensive] No.',
+  '…Yes. But he said not to be. That helped a bit.': '[small voice] …Yes. But he said not to be. That helped a bit.',
+  'I wasn’t going to stop.': '[quietly proud] I wasn’t going to stop.',
+  // Gate watch
+  'Halt. Gate’s shut to anything with hooves, fleas or a crook.': '[gruff, bored, raising his voice] Halt. [flat] Gate’s shut to anything with hooves, fleas or a crook.',
+  'You’ve got at least two of those.': '[deadpan] You’ve got at least two of those.',
+  'There’s a hundred families in there asleep on their own luggage. Half of them brought a child.': '[weary] There’s a hundred families in there asleep on their own luggage. Half of them brought a child.',
+  '…I saw a light over your hills. I told the captain it was a grass fire.': '[after a pause, lower, uneasy] …I saw a light over your hills. I told the captain it was a grass fire.',
+  'He believed me. I didn’t.': '[very quiet] He believed me. … I didn’t.',
+  'Go through. Ask at the well. And walk softly.': '[low, making up his mind] Go through. Ask at the well. [gentler] And walk softly.',
+  'Since dusk. I’ve been trying not to look at it.': '[uneasy, gruff] Since dusk. I’ve been trying not to look at it.',
+  'I know where it’s stopped.': '[tight, quiet] I know where it’s stopped.',
+  'I left my post. Walked down there and stood at the back.': '[subdued, a little ashamed] I left my post. Walked down there and stood at the back.',
+  'Nobody shouted at me. It’s a strange night.': '[wondering] Nobody shouted at me. … It’s a strange night.',
+  // Rivka
+  'If you’re after a bed, so is everyone. If you’re after water, there’s plenty.': '[brisk, tired] If you’re after a bed, so is everyone. If you’re after water, there’s plenty.',
+  'I came for water an hour ago.': '[distracted, staring up] I came for water an hour ago.',
+  'My bucket’s still down there.': '[soft laugh] My bucket’s still down there.',
+  'I don’t think it is night any more. Not really.': '[hushed wonder] I don’t think it is night any more. Not really.',
+  'I took them water. She thanked me as if I’d carried the whole well.': '[touched] I took them water. She thanked me as if I’d carried the whole well.',
+  // Old Serach
+  'You smell of sheep. Good. Stand here a moment. Nobody else does.': '[old, blunt] You smell of sheep. [pleased] Good. Stand here a moment. Nobody else does.',
+  'Go on, go on. Bread doesn’t stay warm out of politeness.': '[shooing, fond] Go on, go on. Bread doesn’t stay warm out of politeness.',
+  'A boy. I said so to the cat.': '[smug, delighted] A boy. I said so to the cat.',
+  'That’s how it’s done.': '[satisfied sigh] That’s how it’s done.',
+  'Tonight the whole town is holding its breath and only the old women have noticed.': '[lower, conspiratorial] Tonight the whole town is holding its breath… and only the old women have noticed.',
+  'Once. From past the last houses, where the rock opens. One cry, and then quiet.': '[hushed] Once. From past the last houses, where the rock opens. One cry… and then quiet.',
+  'Here. Bread, still warm. Nobody ever thinks of the mother.': '[brisk, kind] Here. Bread, still warm. [softly] Nobody ever thinks of the mother.',
+  'You had.': '[dry, firm, old] You had.',
+  // Innkeeper
+  'No. Whatever it is, no. I’ve a tax clerk asleep in my bread oven.': '[at the end of his rope] No. Whatever it is, no. I’ve a tax clerk asleep in my bread oven.',
+  'Still no room. I counted again.': '[flat, exhausted] Still no room. I counted again.',
+  'I didn’t turn them away. I told them the truth. There was no room.': '[defensive] I didn’t turn them away. I told them the truth. [deflating] There was no room.',
+  'And then I saw her face. So I gave them the stable. It’s dry, there’s straw, the ox keeps it warm.': '[quiet, ashamed] And then I saw her face. [recovering] So I gave them the stable. It’s dry, there’s straw, the ox keeps it warm.',
+  'He’s a carpenter. He mended my door hinge on the way out.': '[baffled] He’s a carpenter. He mended my door hinge. On the way out.',
+  'I’d just told him no. Who does that?': '[quietly amazed] I’d just told him no. … Who does that?',
+  'Sleep. Ha.': '[flat, exhausted] Sleep. … Ha.',
+  'And they had my stable. Think of that. My stable.': '[dazed, humbled] And they had my stable. Think of that. … My stable.',
+  // the shepherd, on the road
+  'Where do we even look?': '[plain, a little lost] Where do we even look?',
+  'And then?': '[quiet, patient] And then?',
+  'That bleating. I know that voice.': '[listening] That bleating… I know that voice.',
+  'The star hasn’t moved. It’s waiting.': '[to himself, wondering] The star hasn’t moved. … It’s waiting.',
+  'There you are. Come on, small one.': '[tender, relieved] There you are. Come on, small one.',
+  'So many sleeping, and nobody knows.': '[whispering to himself] So many sleeping, and nobody knows.',
+  'It’s quiet here. Even the wind has stopped.': '[whispering] It’s quiet here. … Even the wind has stopped.',
+  'Camels. Somebody has come a very long way.': '[hushed, puzzled] Camels. … Somebody has come a very long way.',
+  'He was asleep. He’s very small.': '[softly, moved] He was asleep. … He’s very small.',
+  'This one’s lying in a manger. An angel told us. There were a great many of them, after that.': '[plainly, knowing how it sounds] This one’s lying in a manger. An angel told us. … There were a great many of them, after that.',
+  'It’s stopped over your town.': '[quietly] It’s stopped over your town.',
+  // the stable
+  'Come in out of the cold. You’ve walked a long way.': '[low, kind, not to wake the baby] Come in out of the cold. You’ve walked a long way.',
+  'We were told there would be a sign.': '[hushed, awed] We were told… there would be a sign.',
+  'He’s asleep. You can come closer.': '[whispering, smiling] He’s asleep. … You can come closer.',
+  'I’ve nothing to give. Only her. She’s warm.': '[humble, hushed] I’ve nothing to give. Only her. … She’s warm.',
+  'Then he’ll be warm.': '[whispering, tender] Then he’ll be warm.',
+  'And bread. An old woman up the road thought of you.': '[shy, quiet] And bread. An old woman up the road thought of you.',
+  'Bless her. Nobody’s thought of supper.': '[quiet laugh, touched] Bless her. Nobody’s thought of supper.',
+  'I’ve come with nothing. Only what I saw.': '[ashamed, whispering] I’ve come with nothing. … Only what I saw.',
+  'You came. Tell him what you saw.': '[whispering, warm] You came. … Tell him what you saw.',
+  // the angel
+  '“Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.”': '[gently reassuring, radiant] Fear not: … for, behold, I bring you good tidings of great joy, which shall be to all people.',
+  '“For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”': '[solemn, joyful, building] For unto you is born this day, in the city of David, a Saviour, which is Christ the Lord.',
+  '“And this shall be a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger.”': '[tender, almost smiling] And this shall be a sign unto you; Ye shall find the babe… wrapped in swaddling clothes, lying in a manger.',
+};
