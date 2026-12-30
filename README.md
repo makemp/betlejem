@@ -119,8 +119,8 @@ On a computer the lullaby and the boy's flute are played live, note by note. The
 cd tools/light && npm install && npm run songs
 ```
 
-## Publishing with GitLab Pages
+## Publishing with GitHub Pages
 
-`.gitlab-ci.yml` builds the game and publishes `dist` on every push to the default branch (GitLab 17.9 or newer). It works at the root of a domain and in a subfolder. The address is shown under **Deploy > Pages**. If the project is private, only its members can open the site until you change **Settings > General > Visibility > Pages** to *Everyone*.
+`.github/workflows/deploy.yml` builds the game and publishes `dist` on every push to `main`, at https://makemp.github.io/betlejem/. It works at the root of a domain and in a subfolder. To publish again without a push, run the *Deploy* workflow by hand under **Actions**.
 
 Credits and licences are in [CREDITS.md](CREDITS.md).
